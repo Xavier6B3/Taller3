@@ -17,12 +17,15 @@ repositories {
     mavenCentral()
 }
 
-extra["springAiVersion"] = "2.1.0-M1"
+extra["springAiVersion"] = "2.1.0"
 
 dependencies {
 
     implementation("org.springframework.ai:spring-ai-starter-model-openai")
+    implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
+    // CopilotKit AG-UI
+    implementation("com.ag-ui.community:ag-ui-spring-ai-webmvc-boot-starter:2.0.0")
 }
 
 dependencyManagement {
